@@ -11,6 +11,10 @@ Download the scripts and run using:
 ```
 python ao3_fetch_urls_helper.py
 ```
+# Dependencies
+
+This script depends on the [fichub-cli-metadata](https://github.com/fichub-cli-contrib/fichub-cli-metadata) plugin so it needs to be installed in the python environment.
+
 # Usage
 
 ```
