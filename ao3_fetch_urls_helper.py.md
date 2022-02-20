@@ -22,7 +22,7 @@ This script depends on the [fichub-cli-metadata](https://github.com/fichub-cli-c
 usage: ao3-fetch-urls-helper [-h] [-u URL] [--start START] [--end END] [-d]
                              [--version]
 
-A helper script for the '--fetch-urls' option of fichub_cli's metadata plugin
+A helper script for the '--fetch-urls' option of fichub_cli's metadata plugin which can be used to traverse all the pages.
 
 To report issues, open an issue at https://github.com/fichub-cli-contrib/helper-scripts/issues
         
