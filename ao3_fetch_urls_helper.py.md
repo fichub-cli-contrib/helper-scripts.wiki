@@ -1,6 +1,6 @@
 <h1 align="center">ao3-fetch-urls-helper</h1>
 
-A helper script for the '--fetch-urls' option of fichub_cli's metadata plugin<br>
+A helper script for the '--fetch-urls' option of fichub_cli's metadata plugin which can be used to traverse all the pages.<br>
 
 To report issues, open an issue at https://github.com/fichub-cli-contrib/helper-scripts/issues
 
